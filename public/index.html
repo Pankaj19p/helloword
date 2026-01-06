@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal AI Assistant - Voice Chat</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="profile-section">
+                <div class="avatar">
+                    <div class="avatar-circle">
+                        <span class="avatar-initial" id="avatarInitial">?</span>
+                    </div>
+                    <div class="status-indicator" id="statusIndicator"></div>
+                </div>
+                <div class="profile-info">
+                    <h1 id="profileName">Loading...</h1>
+                    <p id="profileRole">Personal AI Assistant</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Chat Interface -->
+        <main class="chat-container">
+            <div class="chat-messages" id="chatMessages">
+                <div class="welcome-message">
+                    <div class="wave-animation">👋</div>
+                    <h2>Welcome to my personal AI assistant!</h2>
+                    <p>Click the microphone to start a voice conversation, or type a message below.</p>
+                </div>
+            </div>
+
+            <!-- Voice Visualization -->
+            <div class="voice-visualizer" id="voiceVisualizer">
+                <div class="bars">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-area">
+                <div class="input-wrapper">
+                    <button class="voice-button" id="voiceButton" title="Click to speak">
+                        <svg class="mic-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                            <line x1="12" y1="19" x2="12" y2="23"></line>
+                            <line x1="8" y1="23" x2="16" y2="23"></line>
+                        </svg>
+                        <span class="pulse-ring"></span>
+                    </button>
+                    <input
+                        type="text"
+                        id="textInput"
+                        placeholder="Type your message or click the mic to speak..."
+                        autocomplete="off"
+                    >
+                    <button class="send-button" id="sendButton">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </div>
+                <div class="status-text" id="statusText">Ready to chat</div>
+            </div>
+        </main>
+
+        <!-- Settings Panel -->
+        <div class="settings-toggle" id="settingsToggle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="3"></circle>
+                <path d="M12 1v6m0 6v6m4.22-13.22l-4.24 4.24m-2.83 2.83l-4.24 4.24m12.73 0l-4.24-4.24m-2.83-2.83l-4.24-4.24"></path>
+            </svg>
+        </div>
+
+        <div class="settings-panel" id="settingsPanel">
+            <h3>Settings</h3>
+            <div class="setting-item">
+                <label for="voiceToggle">
+                    <input type="checkbox" id="voiceToggle" checked>
+                    <span>Auto-play voice responses</span>
+                </label>
+            </div>
+            <div class="setting-item">
+                <label for="darkModeToggle">
+                    <input type="checkbox" id="darkModeToggle" checked>
+                    <span>Dark mode</span>
+                </label>
+            </div>
+            <div class="setting-item">
+                <button class="clear-button" id="clearChat">Clear Conversation</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
